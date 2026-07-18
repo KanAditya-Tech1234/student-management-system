@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Search Student</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h2>Search Student</h2>
+
+    <form id="searchForm">
+
+        <div class="radio-group">
+            <label>
+                <input type="radio" name="searchType" value="name" checked>
+                Search by Name
+            </label>
+
+            <label>
+                <input type="radio" name="searchType" value="age">
+                Search by Age
+            </label>
+        </div>
+
+        <input
+            type="text"
+            id="searchValue"
+            placeholder="Enter Name or Age"
+            required>
+
+        <button type="submit">
+            Search
+        </button>
+
+    </form>
+
+    <br>
+
+    <div id="result"></div>
+
+    <br>
+
+    <a href="/">
+        <button>Home</button>
+    </a>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
